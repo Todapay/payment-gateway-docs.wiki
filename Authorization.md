@@ -67,5 +67,5 @@ const signature = createHmac('sha256', secretKey)
   .update(JSON.stringify(data), 'utf8')
   .digest('base64')
 
-console.log(signature); // 6nMyYkUf91GCcBUz+sQ0iJ5GZFaYcRJuXF89KzoJw8c=
+console.log(signature);
 ```

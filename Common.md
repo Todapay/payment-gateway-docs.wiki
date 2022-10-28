@@ -5,8 +5,8 @@
 Retrieve balance for all or specified currencies. If `currencyCodes` param not passed, return balances for all currencies.
 
 | Param         | Description                               | Example | Required |
-| ------------- | ----------------------------------------- | ------- | -------- |
-| currencyCodes | Get balance only for specified currencies | EUR,RUB | ❌        |
+| ------------- | ----------------------------------------- | ------ | -------- |
+| currencyCodes | Get balance only for specified currencies | EUR | ❌        |
 
 Request:
 
@@ -20,6 +20,5 @@ Response:
 ```json
 {
   "EUR": 100,
-  "RUB": 9999
 }
 ```
