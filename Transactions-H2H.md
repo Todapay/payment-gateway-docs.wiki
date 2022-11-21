@@ -18,7 +18,7 @@ Content-type: application/json
 	"type":            "auth",
 	"orderId":         "your-uniq-order-id",
 	"redirectUrl":     "https://wp.pl",
-	"failRedirectUrl": "https://client-stage.niko.technology/transactions/status/failed",
+	"failRedirectUrl": "https://client.url.com/transactions/status/failed",
 	"browser":         {
 		"acceptHeader":   "*/*",
 		"userAgent":      "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/102.0.0.0 Safari/537.36",
