@@ -18,6 +18,7 @@ Content-type: application/json
 	"type":            "auth",
 	"orderId":         "your-uniq-order-id",
 	"redirectUrl":     "https://wp.pl",
+    "confirmationUrl": "https://some-partner.todapay.com/confirm"
 	"failRedirectUrl": "https://client.url.com/transactions/status/failed",
 	"browser":         {
 		"acceptHeader":   "*/*",
@@ -75,6 +76,7 @@ Response:
 | orderId                | string        | ✔️       | Your uniq transaction identification (must be uniq per terminal)                                           |
 | redirectUrl            | string        | ✔️       | Redirect url for all transaction statuses                                                                  |
 | failRedirectUrl        | string        | ❌       | Redirect url for failed transaction (optional)                                                             |
+| confirmationUrl        | string        | ❌       | URL to which webhook with transaction data will be sent. Should be some API handler to perform actions, depends on transaction status or other params                                                             |
 | browser                | object        | ✔️       | An object of browser characteristics                                                                       |
 | browser.acceptHeader   | string        | ✔️       | The customer's browser Accept header                                                                       |
 | browser.userAgent      | string        | ✔️       | The customer's browser userAgent string                                                                    |

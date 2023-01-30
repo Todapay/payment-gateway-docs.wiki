@@ -22,6 +22,7 @@ Response:
       "identifier": null,
       "notes": null,
       "type": "auto-card",
+      "confirmationUrl": "https://some-partner.todapay.com/confirm",
       "requisites": {
         "cardNumber": "4111111111111111"
       },
@@ -45,6 +46,7 @@ Response:
 | status                | Withdrawal status. Enum [Withdrawal statuses](Enums.md#Withdrawal statuses) | string        |
 | notes                 | Additional info about withdrawal provided by partner                        | string        |
 | type                  | Withdrawal types. Enum [Withdrawal types](Enums.md#Withdrawal types)        | string        |
+| confirmationUrl  | URL to which webhook with transaction data will be sent. Should be some API handler to perform actions, depends on transaction status or other params | string |
 | requisites            | Object with additional parameters depends on withdrawal type                | string        |
 | requisites.cardNumber | Card number for auto-card withdrawal                                        | string        |
 | createdAt             | withdrawal creation iso date string                                         | string        |
